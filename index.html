@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bositjon's GamingZone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- LOADING SCREEN -->
+    <div id="loader">
+    <div class="loader-logo">BG<span>Z</span></div>
+    <div class="loader-line"><div></div></div>
+    <p>INITIALIZING GAMING ZONE...</p>
+</div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="#" class="logo">BOSIT<span>GZ</span></a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#games">Games</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="header-actions">
+            <button id="themeBtn" class="icon-btn">☀️</button>
+            <button id="loginBtn" class="login-btn">LOGIN</button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="status">
+                    <span class="status-dot"></span>
+                    NEXT GENERATION GAMING
+                </div>
+
+                <h1>
+                    ENTER THE
+                    <span>GAMING ZONE</span>
+                </h1>
+
+                <p>
+                    Welcome to Bositjon's GamingZone.
+                    Discover games, explore new worlds
+                    and enjoy the ultimate gaming experience.
+                </p>
+
+                <button id="startBtn" class="start-btn">
+                    <span>▶</span> START NOW
+                </button>
+
+                <div class="hero-stats">
+                    <div>
+                        <h2>24/7</h2>
+                        <p>ONLINE</p>
+                    </div>
+                    <div>
+                        <h2>100%</h2>
+                        <p>GAMING</p>
+                    </div>
+                    <div>
+                        <h2>∞</h2>
+                        <p>FUN</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="circle circle-one"></div>
+                <div class="circle circle-two"></div>
+                <div class="game-icon">🎮</div>
+                <div class="floating-card card-one">⚡ POWER UP</div>
+                <div class="floating-card card-two">LEVEL 01</div>
+            </div>
+        </section>
+
+        <!-- GAMES -->
+        <section class="games-section reveal" id="games">
+            <div class="section-heading">
+                <span>EXPLORE</span>
+                <h2>FEATURED GAMES</h2>
+                <p>Choose your next adventure.</p>
+            </div>
+
+            <div class="games-grid">
+                <div class="game-card">
+                    <div class="game-image game-one">🏎️</div>
+                    <div class="game-info">
+                        <span>RACING</span>
+                        <h3>Speed Legends</h3>
+                        <p>Feel the speed.</p>
+                        <button class="game-btn" data-game="Speed Legends">EXPLORE →</button>
+                    </div>
+                </div>
+
+                <div class="game-card">
+                    <div class="game-image game-two">🌌</div>
+                    <div class="game-info">
+                        <span>ADVENTURE</span>
+                        <h3>Space World</h3>
+                        <p>Explore the universe.</p>
+                        <button class="game-btn" data-game="Space World">EXPLORE →</button>
+                    </div>
+                </div>
+
+                <div class="game-card">
+                    <div class="game-image game-three">⚔️</div>
+                    <div class="game-info">
+                        <span>ACTION</span>
+                        <h3>Battle Arena</h3>
+                        <p>Enter the arena.</p>
+                        <button class="game-btn" data-game="Battle Arena">EXPLORE →</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about-section reveal" id="about">
+            <div class="about-box">
+                <span>ABOUT OUR PLATFORM</span>
+                <h2>MORE THAN JUST A GAME.</h2>
+                <p>
+                    Bositjon's GamingZone — a futuristic gaming
+                    platform concept made for gamers.
+                    Discover, explore and enjoy!
+                </p>
+                <div class="about-label">POWERED BY BOSITJON ⚡</div>
+            </div>
+        </section>
+    </main>
+
+    <!-- MUSIC PLAYER -->
+    <div class="music-player">
+        <div class="music-info">
+            <div class="music-cover">🎵</div>
+            <div>
+                <h4>Gaming Music</h4>
+                <p id="musicStatus">Ready to play</p>
+            </div>
+        </div>
+
+        <audio id="audio" src="./music.mp3" loop></audio>
+
+        <div class="music-controls">
+            <button id="musicBtn">▶</button>
+            <span id="musicLabel">PLAY</span>
+        </div>
+    </div>
+
+    <!-- LOGIN MODAL -->
+    <div class="modal" id="authModal">
+        <div class="modal-box">
+            <button class="close-btn" id="closeModal">✕</button>
+
+            <div class="modal-logo">BG<span>Z</span></div>
+            <h2 id="authTitle">WELCOME BACK</h2>
+            <p id="authSubtitle">Login to GamingZone</p>
+
+            <form id="authForm">
+                <input type="text" id="username"
+                    placeholder="Username" required>
+
+                <input type="password" id="password"
+                    placeholder="Password" required minlength="4">
+
+                <button type="submit" class="submit-btn" id="submitBtn">
+                    LOGIN
+                </button>
+            </form>
+
+            <p class="switch-text">
+                <span id="switchLabel">Don't have an account?</span>
+                <button id="switchAuth">REGISTER</button>
+            </p>
+
+            <p id="authMessage"></p>
+        </div>
+    </div>
+
+    <!-- NOTIFICATION -->
+    <div id="notification" class="notification"></div>
+
+    <footer>
+        <p>© 2026 BOSITJON'S GAMINGZONE</p>
+        <span>DESIGNED FOR GAMERS ⚡</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
